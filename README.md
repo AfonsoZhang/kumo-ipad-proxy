@@ -68,7 +68,7 @@ socks5://user:pass@203.0.113.24:1080#Miya IP
 
 - macOS 上的 **Xcode 16 或更新**（项目使用 iPadOS 17 SDK，Swift 5 语言模式）
 - 一台 iPadOS 17+ 的 iPad
-- 付费 Apple Developer Program 账号（Network Extension / App Group 签名通常不适用于免费个人 Team）
+- 付费 Apple Developer Program 账号：`Network Extensions` 能力只对付费 ADP / ADEP 团队开放；免费 Personal Team 无法为包含 `packet-tunnel-provider` 的 target 签名。（App Groups 本身在免费团队可用，但它不能绕过 Network Extension 的签名限制。）
 - `xcodegen` 只在修改 `project.yml` 后重新生成工程时需要；仓库已包含生成好的 `Kumo.xcodeproj`
 - GitHub 仓库不提交 212 MB 的 Libbox 二进制；首次 clone 后运行一次 `bash scripts/fetch_libbox.sh`
 
