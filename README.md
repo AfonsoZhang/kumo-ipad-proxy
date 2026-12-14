@@ -79,6 +79,9 @@ bash scripts/fetch_libbox.sh      # 下载并校验 Libbox 1.14.3-r2，安装到
 open Kumo.xcodeproj
 ```
 
+脚本不可用或想直接下载时，[Libbox 1.14.3-r2 release](https://github.com/AfonsoZhang/kumo-ipad-proxy/releases/tag/libbox-1.14.3-r2)
+提供同一份原始 `Libbox.xcframework.zip` 镜像（含 macOS slice；iOS 构建只需要其中的 iOS slices）。
+
 ### 1. 签名与能力
 
 打开 `Kumo.xcodeproj`，为 **Kumo** 与 **KumoPacketTunnel** 两个 target 选择同一个 Team。
