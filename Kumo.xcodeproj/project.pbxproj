@@ -1,0 +1,556 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		012CDFCB8638C135A61DED3C /* KumoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 9196610759EE50F5A2C38845 /* KumoKit */; };
+		172075A47B671F493036108B /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B81DD059401A0EE174BDF94 /* NetworkExtension.framework */; };
+		2565B858F61824FFB55698CE /* KumoPacketTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FD86C6A30787E9E626EB9D8C /* KumoPacketTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		32CB6106EC006BD378DEA2A7 /* KumoKit in Frameworks */ = {isa = PBXBuildFile; productRef = CD6710E5E894420935B30899 /* KumoKit */; };
+		4CA185DD159196147C899415 /* Libbox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE51E48B68AECFABD5AA198A /* Libbox.xcframework */; };
+		648A4A2601F57167E15B5500 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B81DD059401A0EE174BDF94 /* NetworkExtension.framework */; };
+		B10AE15DA01803D7B1B30E79 /* Libbox.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = EE51E48B68AECFABD5AA198A /* Libbox.xcframework */; };
+		B23240708F5B02A3B05EF795 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 40DD207AF81356FA2C0C9D86 /* Assets.xcassets */; };
+		C9B96DC46FA40574E7F66DB7 /* PlatformInterface.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1BAE36EA4602E84806780DE /* PlatformInterface.swift */; };
+		CBA180558D970F833629BAFA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DE02E1566917B1F17373C9C0 /* PrivacyInfo.xcprivacy */; };
+		EBBE3E417B61ECD56363652F /* KumoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF6A07DCDBBB9C3BE3090569 /* KumoApp.swift */; };
+		F2021161E5D2449415D210B1 /* TunnelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 070C1D9240771F6BF3103BD1 /* TunnelController.swift */; };
+		F4E8CC23493582E07FE9190F /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7380D1866822BCBB914B55FD /* PacketTunnelProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2B76B8BAAC1D333CD9BEB2CF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA127569E29FF9AC5C4FC52E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12326BCB0A59DC8696F9448E;
+			remoteInfo = KumoPacketTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		0B0FE5B63DD93E6C4174E1D5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2565B858F61824FFB55698CE /* KumoPacketTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		070C1D9240771F6BF3103BD1 /* TunnelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TunnelController.swift; sourceTree = "<group>"; };
+		0A17B5726EDC4E3BBE1F3114 /* Kumo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Kumo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		40DD207AF81356FA2C0C9D86 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7380D1866822BCBB914B55FD /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		7B81DD059401A0EE174BDF94 /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		D2D0E7C8DFE9C660F5E09C3E /* kumo */ = {isa = PBXFileReference; lastKnownFileType = folder; name = kumo; path = .; sourceTree = SOURCE_ROOT; };
+		DE02E1566917B1F17373C9C0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		EE51E48B68AECFABD5AA198A /* Libbox.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Libbox.xcframework; path = Frameworks/Libbox.xcframework; sourceTree = "<group>"; };
+		F1BAE36EA4602E84806780DE /* PlatformInterface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlatformInterface.swift; sourceTree = "<group>"; };
+		FD86C6A30787E9E626EB9D8C /* KumoPacketTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = KumoPacketTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF6A07DCDBBB9C3BE3090569 /* KumoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KumoApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		12037CB0B147512936EC6FBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32CB6106EC006BD378DEA2A7 /* KumoKit in Frameworks */,
+				4CA185DD159196147C899415 /* Libbox.xcframework in Frameworks */,
+				172075A47B671F493036108B /* NetworkExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0599E7D301E2F949D9B01B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				012CDFCB8638C135A61DED3C /* KumoKit in Frameworks */,
+				B10AE15DA01803D7B1B30E79 /* Libbox.xcframework in Frameworks */,
+				648A4A2601F57167E15B5500 /* NetworkExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E8F57639973026642CC186C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EE51E48B68AECFABD5AA198A /* Libbox.xcframework */,
+				7B81DD059401A0EE174BDF94 /* NetworkExtension.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4865CB1DB9B55743E16126BC /* KumoApp */ = {
+			isa = PBXGroup;
+			children = (
+				FF6A07DCDBBB9C3BE3090569 /* KumoApp.swift */,
+				070C1D9240771F6BF3103BD1 /* TunnelController.swift */,
+			);
+			path = KumoApp;
+			sourceTree = "<group>";
+		};
+		78B2171E73AEBA11C6DBC352 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A17B5726EDC4E3BBE1F3114 /* Kumo.app */,
+				FD86C6A30787E9E626EB9D8C /* KumoPacketTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7F0FDB6392E63D56895DF9E8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				40DD207AF81356FA2C0C9D86 /* Assets.xcassets */,
+				DE02E1566917B1F17373C9C0 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		7FA8C5C156B61C82A2BB8415 /* PacketTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				7380D1866822BCBB914B55FD /* PacketTunnelProvider.swift */,
+				F1BAE36EA4602E84806780DE /* PlatformInterface.swift */,
+			);
+			path = PacketTunnel;
+			sourceTree = "<group>";
+		};
+		B82FF6262DF8F66D07817DB3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4865CB1DB9B55743E16126BC /* KumoApp */,
+				7FA8C5C156B61C82A2BB8415 /* PacketTunnel */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		C7B2B2C98859CC74053E54BE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D2D0E7C8DFE9C660F5E09C3E /* kumo */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		CEA736F0D9B9FB4523F00100 = {
+			isa = PBXGroup;
+			children = (
+				C7B2B2C98859CC74053E54BE /* Packages */,
+				7F0FDB6392E63D56895DF9E8 /* Resources */,
+				B82FF6262DF8F66D07817DB3 /* Sources */,
+				0E8F57639973026642CC186C /* Frameworks */,
+				78B2171E73AEBA11C6DBC352 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12326BCB0A59DC8696F9448E /* KumoPacketTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13089FD3C1A1D7D090579FDC /* Build configuration list for PBXNativeTarget "KumoPacketTunnel" */;
+			buildPhases = (
+				07F8ED5F1DCC9DDC720DCABD /* Sources */,
+				F0599E7D301E2F949D9B01B8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KumoPacketTunnel;
+			packageProductDependencies = (
+				9196610759EE50F5A2C38845 /* KumoKit */,
+			);
+			productName = KumoPacketTunnel;
+			productReference = FD86C6A30787E9E626EB9D8C /* KumoPacketTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		80252F83DF99B9519CBEC84A /* Kumo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83CBEB5356D588BF5AB06251 /* Build configuration list for PBXNativeTarget "Kumo" */;
+			buildPhases = (
+				C8C486152016BBAFEBD72699 /* Sources */,
+				630038967AB4DF18CE7B033D /* Resources */,
+				12037CB0B147512936EC6FBA /* Frameworks */,
+				0B0FE5B63DD93E6C4174E1D5 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E2E29B3204B19F7E751FE927 /* PBXTargetDependency */,
+			);
+			name = Kumo;
+			packageProductDependencies = (
+				CD6710E5E894420935B30899 /* KumoKit */,
+			);
+			productName = Kumo;
+			productReference = 0A17B5726EDC4E3BBE1F3114 /* Kumo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA127569E29FF9AC5C4FC52E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					12326BCB0A59DC8696F9448E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					80252F83DF99B9519CBEC84A = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 166E2264022D4649209251B3 /* Build configuration list for PBXProject "Kumo" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = CEA736F0D9B9FB4523F00100;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EBC68A0DE7F0235E60574BFE /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 78B2171E73AEBA11C6DBC352 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				80252F83DF99B9519CBEC84A /* Kumo */,
+				12326BCB0A59DC8696F9448E /* KumoPacketTunnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		630038967AB4DF18CE7B033D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B23240708F5B02A3B05EF795 /* Assets.xcassets in Resources */,
+				CBA180558D970F833629BAFA /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		07F8ED5F1DCC9DDC720DCABD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4E8CC23493582E07FE9190F /* PacketTunnelProvider.swift in Sources */,
+				C9B96DC46FA40574E7F66DB7 /* PlatformInterface.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8C486152016BBAFEBD72699 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBBE3E417B61ECD56363652F /* KumoApp.swift in Sources */,
+				F2021161E5D2449415D210B1 /* TunnelController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E2E29B3204B19F7E751FE927 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12326BCB0A59DC8696F9448E /* KumoPacketTunnel */;
+			targetProxy = 2B76B8BAAC1D333CD9BEB2CF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4132A3CDFC611DAF9D353C39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4F0C68F6A5EFCFFAAA3E037E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Kumo.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.kumo.relay;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		A922AD7AE4CBF828299CB95F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/KumoPacketTunnel.entitlements;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.kumo.relay.PacketTunnel;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		B75FB3D4AF9891C27EDD0DBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F80DC5315A812A105E2BC1D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = PacketTunnel/KumoPacketTunnel.entitlements;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PacketTunnel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = app.kumo.relay.PacketTunnel;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		FA619952F33F91A068FFBE7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Kumo.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.kumo.relay;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13089FD3C1A1D7D090579FDC /* Build configuration list for PBXNativeTarget "KumoPacketTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F80DC5315A812A105E2BC1D5 /* Debug */,
+				A922AD7AE4CBF828299CB95F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		166E2264022D4649209251B3 /* Build configuration list for PBXProject "Kumo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B75FB3D4AF9891C27EDD0DBE /* Debug */,
+				4132A3CDFC611DAF9D353C39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		83CBEB5356D588BF5AB06251 /* Build configuration list for PBXNativeTarget "Kumo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA619952F33F91A068FFBE7F /* Debug */,
+				4F0C68F6A5EFCFFAAA3E037E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		EBC68A0DE7F0235E60574BFE /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9196610759EE50F5A2C38845 /* KumoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KumoKit;
+		};
+		CD6710E5E894420935B30899 /* KumoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KumoKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FA127569E29FF9AC5C4FC52E /* Project object */;
+}
